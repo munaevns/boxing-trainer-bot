@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+webapp/node_modules/
+
+# Build outputs
+dist/
+webapp/dist/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/

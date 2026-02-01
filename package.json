@@ -1,0 +1,30 @@
+{
+  "name": "boxing-trainer-bot",
+  "version": "1.0.0",
+  "description": "Telegram бот для тренера по боксу",
+  "main": "dist/bot.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/bot.js",
+    "dev": "tsx watch src/bot.ts",
+    "api": "tsx watch src/api/index.ts",
+    "dev:all": "concurrently \"npm run dev\" \"npm run api\""
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.1",
+    "express": "^5.2.1",
+    "grammy": "^1.21.1",
+    "lowdb": "^7.0.1",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.11.16",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
